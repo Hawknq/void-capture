@@ -106,6 +106,7 @@
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.6.0** | Görüntüdeki yazıyı kopyalama, yarım kalan kaydı kurtarma, sağ tık menüsü, yeni kısayollar, geçmiş sınırı 20–200, İngilizce |
 | **1.5.0** | Adım ve büyüteç araçları, Güzelleştir, otomatik gizle, dosya adı şablonları, geçmişte arama/etiket/toplu silme, ayrı ses seviyeleri, imleç vurgusu, canlı logo |
 | **1.4** | GIF kaydı, kayıt kırpma, gizli alan |
 | **1.3** | Bölge kaydı ve hazır oranlar, mikrofon sustur, ses göstergesi |
