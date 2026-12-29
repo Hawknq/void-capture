@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## v1.6.0
+- 🛟 Kayıt sigortası: tarayıcı kapanırsa yarım kayıt kurtarılabilir
+- 🖱️ Sağ tık menüsü
+- ⌨️ Kayıt başlat (Alt+Shift+R) ve tüm sayfa kısayolu
+- 🔤 Görüntüdeki yazıyı kopyalama (cihazında çalışır)
+- 🗂️ Geçmiş sınırı ayarlanabilir: 20–200
+- 🌍 İngilizce, yeni sürüm bildirimi, Hakkında
+
 ## v1.5.0
 - **Adım aracı (S):** Numaralı rozet ve yanına açıklama, tıklamalı anlatımlar için.
 - **Büyüteç aracı (M):** Sürüklediğin alanı 1.5x / 2x / 3x büyütüp üstüne koyar. Bulanıklaştırılmış bilgi büyüteçte görünmez.

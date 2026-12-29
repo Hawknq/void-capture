@@ -1,11 +1,11 @@
 # VOID Capture — Gizlilik Politikası
 
-**Son güncelleme: 19 Aralık 2026**
+**Son güncelleme: 29 Aralık 2026**
 
 VOID Capture, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
 ## Kısaca
-**VOID Capture hiçbir veri toplamaz ve hiçbir yere veri göndermez.** Eklentinin kendi sunucusu yoktur; analiz, reklam veya takip aracı kullanmaz. Ekran görüntüleri ve kayıtlar yalnızca bilgisayarınıza iner.
+**VOID Capture hiçbir veri toplamaz ve toplanan hiçbir veriyi geliştiriciye göndermez.** Eklentinin kendi sunucusu yoktur; analiz, reklam veya takip aracı kullanmaz. Ekran görüntüleri ve kayıtlar yalnızca bilgisayarınıza iner.
 
 ## Tarayıcınızda saklananlar
 Yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local` ve eklentinin kendi yerel veritabanı) tutulur ve cihazınızdan çıkmaz:
@@ -21,6 +21,10 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 - **İndirmeler:** Görüntü ve videoları İndirilenler\VOID Capture klasörüne kaydetmek için.
 - **Pano yazma:** "Kopyala" düğmesi için.
 - **Depolama:** Yukarıdaki ayarları ve son görüntüleri saklamak için.
+
+## Sürümle gelen ağ istekleri
+- **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
+- **Görüntüdeki yazıyı alma (OCR):** eklentinin içindeki Tesseract ile cihazında yapılır; görüntü hiçbir yere gönderilmez.
 
 ## Üçüncü taraflar
 Eklenti hiçbir siteye ek veri göndermez. GIF üretimi eklentinin içindeki yerel bir kütüphane (gifenc) ile yapılır.
