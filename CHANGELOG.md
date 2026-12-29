@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.6.1
+- 🎨 Yeni logo (kayıt) ve mavi tema
+- 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
+
 ## v1.6.0
 - 🛟 Kayıt sigortası: tarayıcı kapanırsa yarım kayıt kurtarılabilir
 - 🖱️ Sağ tık menüsü
