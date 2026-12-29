@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.6.2
+- 🎥 Yeni logolar: Deklanşör, Video, Ekran, Halka
+- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+
 ## v1.6.1
 - 🎨 Yeni logo (kayıt) ve mavi tema
 - 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
