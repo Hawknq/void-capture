@@ -43,10 +43,9 @@
 
 <img src="images/t-ekran.png" alt="" width="100%">
 
+<p align="center"><img src="images/p-cekim.png" alt="Ekran görüntüsü ve kayıt" width="100%"></p>
 
-| Ekran görüntüsü | Kayıt | Düzenleyici |
-| :---: | :---: | :---: |
-| <img src="images/01-ekran-goruntusu.png" width="250"> | <img src="images/02-kayit.png" width="250"> | <img src="images/03-duzenleyici.png" width="250"> |
+<p align="center"><img src="images/p-duzen.png" alt="Görüntü düzenleyici" width="100%"></p>
 
 > Ekran görüntülerindeki sayfa örnek veridir.
 
