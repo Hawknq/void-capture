@@ -1,6 +1,6 @@
 # VOID Capture — Gizlilik Politikası
 
-**Son güncelleme: 29 Aralık 2026**
+**Son güncelleme: 2 Ocak 2027**
 
 VOID Capture, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -21,6 +21,7 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 - **İndirmeler:** Görüntü ve videoları İndirilenler\VOID Capture klasörüne kaydetmek için.
 - **Pano yazma:** "Kopyala" düğmesi için.
 - **Depolama:** Yukarıdaki ayarları ve son görüntüleri saklamak için.
+- **Bildirimler:** Kısayol ya da sağ tıkla görüntü alınamadığında nedenini söylemek için.
 
 ## Sürümle gelen ağ istekleri
 - **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
@@ -34,6 +35,12 @@ Eklenti çocuklardan bilerek veri toplamaz. Zaten hiçbir kişisel veri toplamam
 
 ## Değişiklikler
 Bu metin, ürün veya yasal gereklilikler değiştiğinde güncellenebilir. Güncel hali her zaman bu depodadır; en üstteki tarih değiştirilir.
+
+## Ayar yedeği
+"Ayarları yedekle" dediğinde ayarların cihazına bir dosya olarak iner; hiçbir yere gönderilmez. Dosya yalnızca sen "Yedekten yükle" ile seçtiğinde okunur.
+
+## Yarım kalan çizimler
+Düzenleyicide çizim yaparken görüntünün çizimsiz hali ve çizimlerin, sayfa yenilenince geri gelsin diye yalnızca bu tarayıcıda tutulur. Bir günden eski kayıtlar sonraki açılışta, görüntüyü geçmişten sildiğinde de hemen silinir.
 
 ## İletişim ve haklarınız
 6698 sayılı KVKK ve (geçerli olduğu yerlerde) GDPR kapsamındaki haklarınız ve tüm sorularınız için:

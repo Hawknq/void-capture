@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## v1.7.0
+- 🔔 Kısayol ya da sağ tıkla görüntü alınamazsa bildirim çıkıyor
+- ✏️ Düzenleyiciyi yenileyince çizimlerin kaybolmuyor
+- 💾 Ayar yedeği: Hakkında penceresinden yedekle, geri yükle
+
 ## v1.6.2
 - 🎥 Yeni logolar: Deklanşör, Video, Ekran, Halka
 - 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır

@@ -19,7 +19,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.6.2-22b8f0?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.7.0-22b8f0?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Gizlilik" src="https://img.shields.io/badge/veri_toplamaz-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22b8f0?style=for-the-badge">
@@ -35,10 +35,11 @@
 
 ---
 
-## 🆕 1.6.2 ile gelenler
+## 🆕 1.7.0 ile gelenler
 
-- 🎥 Yeni logolar: Deklanşör, Video, Ekran, Halka
-- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+- 🔔 Kısayol ya da sağ tıkla görüntü alınamazsa bildirim çıkıyor
+- ✏️ Düzenleyiciyi yenileyince çizimlerin kaybolmuyor
+- 💾 **Ayar yedeği:** Hakkında penceresinden yedekle, geri yükle
 
 
 <img src="images/t-ekran.png" alt="" width="100%">
@@ -102,6 +103,7 @@
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.7.0** | Alınamayan görüntüde bildirim, yenilemede korunan çizimler, ayar yedeği |
 | **1.6.2** | Yeni logolar (Deklanşör, Video, Ekran, Halka); renk her simgeye uygulanır |
 | **1.6.1** | Görünüm penceresi (renk, yazı ve logo stili), yeni logo ve mavi tema |
 | **1.6.0** | Görüntüdeki yazıyı kopyalama, yarım kalan kaydı kurtarma, sağ tık menüsü, yeni kısayollar, geçmiş sınırı 20–200, İngilizce |
